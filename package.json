@@ -9,11 +9,11 @@
         "astro": "astro"
     },
     "dependencies": {
-        "@ai-sdk/anthropic": "^2.0.38",
+        "@ai-sdk/anthropic": "^3.0.148",
         "@astrojs/check": "^0.9.6",
         "@astrojs/vercel": "^9.0.0",
         "@vercel/postgres": "^0.10.0",
-        "ai": "^5.0.81",
+        "ai": "^6.0.344",
         "astro": "^5.15.1",
         "dotenv": "^17.2.3",
         "drizzle-orm": "^0.44.7",
@@ -22,11 +22,15 @@
         "marked": "^16.4.1",
         "nanoid": "^5.1.6",
         "pg": "^8.20.0",
-        "typescript": "^5.9.3"
+        "typescript": "^5.9.3",
+        "zod": "^3.25.76"
     },
     "devDependencies": {
         "@types/jsdom": "^27.0.0",
         "drizzle-kit": "^0.31.6",
         "sass": "^1.93.2"
+    },
+    "overrides": {
+        "@vercel/nft": "^1.11.0"
     }
 }

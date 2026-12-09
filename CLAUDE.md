@@ -76,7 +76,7 @@ The project has two distinct layouts for different sections:
 The application uses Anthropic's Claude AI for generating tech stack recommendations:
 
 - **Model**: Claude Sonnet 4.5 (`claude-sonnet-4.5`)
-- **SDK**: Vercel AI SDK (`ai` package v5.0.81) with Anthropic provider (`@ai-sdk/anthropic` v2.0.38)
+- **SDK**: Vercel AI SDK (`ai` package v6) with Anthropic provider (`@ai-sdk/anthropic` v3)
 - **System Prompt**: Defined in `src/lib/prompt.ts` - guides AI to provide tech stack recommendations
 - **Tools**: AI has access to custom tools (search, calculate) for enhanced functionality
 
@@ -220,8 +220,8 @@ The application has an extensible AI tools system located in `src/lib/tools/`:
 
 - Astro v5.15.1 (SSR framework with Vercel adapter)
 - Anthropic Claude AI via Vercel AI SDK:
-  - `ai` v5.0.81 (Vercel AI SDK)
-  - `@ai-sdk/anthropic` v2.0.38
+  - `ai` v6 (Vercel AI SDK)
+  - `@ai-sdk/anthropic` v3
 - PostgreSQL with Drizzle ORM:
   - `drizzle-orm` v0.44.7
   - `@vercel/postgres` v0.10.0
